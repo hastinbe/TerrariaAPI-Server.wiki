@@ -7,4 +7,5 @@ h2. Development
 * *[[Contributing]]* -- Detailed guide on how to contribute to the project
 * *[[Compiling]]* -- How to setup your development environment
 * [[Coding Standard]] -- Please follow these when contributing patches
+* [[Branches and Releases]] -- Source code organisation and schedules
 * "Travis CI Build Status":https://travis-ci.org/hastinbe/TerrariaAPI-Server
